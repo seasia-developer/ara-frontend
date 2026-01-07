@@ -1,0 +1,14 @@
+@media (min-width: 600px) {
+    .css-e2l84l-MuiToolbar-root {
+        min-height: 68px !important;
+    }
+}
+
+.MuiBox-root.css-i9gxme {
+  width: calc(100% - 240px) !important;
+}
+.custom-multi-select-dropdown {
+  max-height: 200px; /* Adjust based on UI */
+  overflow-y: auto;
+  z-index: 9999; /* Ensure it's above other elements */
+}
